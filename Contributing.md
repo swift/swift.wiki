@@ -1,0 +1,41 @@
+## Contributing
+
+This page is intended as a quick overview of 'what you need to know' if you want to start contributing to Swift/Swiften. It's largely written for students hoping to participate in the Google Summer of Code for Swift, although it's generally applicable to anyone wanting to write some code with us, apart from a couple of GSoC-specific bits.
+
+## A brief introduction
+Swift has three parts:
+
+### Swiften
+/Swiften is our XMPP library. All the stream stack belongs in here, along with parsers and serialisers for XMPP elements, and the element classes themselves. There is API documentation at http://swift.im/swiften/
+
+###/Swift/Controllers
+The controllers contain all the logic in Swift, and tie together Swiften with the UI. The UI is defined as a series of interfaces within the Controllers tree. All manipulation of the UI is done through these, rather than directly (QtUI will ultimately not be the only available interface). Everything starts in the MainController.cpp, so that's the first class to look at here. Events from the UI (e.g. user requests to open a chat) flow through the UIEventStream.
+
+###/Swift/QtUI
+This is an implementation, using Qt, of the UI interfaces defined in the Controllers. Logic doesn't belong in here, just what's necessary to render the Controller requests, and to feed events back. This is the only part of Swift permitted to rely on Qt.
+
+## Talk to us!
+We'd really like to talk with you a bit, so please come by the XSF's GSoC MUC room at gsoc@muc.xmpp.org (Swift also has its own MUC room at swift@rooms.swift.im), please come and have a chat - we like to know the people we're thinking about working with for the summer (please be aware that issues with Google Talk's XMPP server means it's not usually usable for joining MUC rooms), which is also the reason for...
+
+## Having a play ("Teaser Tasks")
+We recommend that prospective students get stuck in with some simple tasks before the application period - this serves (at least) three purposes: you get to decide if you like working with Swift (and with us!); you get up to speed on the codebase and can, if selected, hit the ground running for GSoC; you can show us that you're able to work within the Swift codebase, which makes it much easier to judge applications for projects later. Plus you could get some of your code committed into Swift, which is good too :)
+
+If you want to get your hands dirty with some simple(ish) tasks, here are a selection of suggestions. Please do stop by the MUC room to discuss them further (don't feel you have to struggle alone if the new codebase is daunting), we'd like to know what you're working on and we're here to help (support you, not write code for you!). These explanations may not be terribly clear, if not please ask Kev to explain what he meant when he wrote them. The aim here is not for prospective GSoCcers to play "Guess the task". We'll be happy to point you at the appropriate bit of code to start looking.
+
+### 'Send XML' from Debug window
+Requiring a little code in the Controllers and QtUI, this would add a button to the Debug Console that, when pressed, brings up a window allowing a user to enter XML to send directly. You would select whether to send iq/message/presence stanzas, select appropriate attributes for the stanza type and it would then construct a stanza using a RawXMLPayload, of a type and with attributes dependent upon the user's selection.
+
+### Popup bar in MUC for easy rejoin
+This requires a quick touch of the Controllers, and is then mostly UI work. When the user leaves a MUC, and they didn't request this (e.g. they were kicked) add a bar to the top of the chat tab with a button to rejoin the room.
+
+### Connection debug dialog
+This would be a simple view providing a quick diagnostic of the connection/server. It would include server version and uptime, whether the connection is encrypted and if so the server certificate (the certificate information is already available at the top of the roster). This means creating a new Controller and a new dialog in QtUI.
+
+### Emoticon input
+Swift supports a small number of emoticons. This task would see you put an emoticon button in the chat window that the user can press to bring up a dynamic view of the available emoticons, and insert one when it's selected. It might also use the now commonly used unicode emoticons.
+
+### Star-to-bookmark MUCs
+Swift supports bookmarking MUC rooms, including the option to autojoin them. For this task you'd add a star to the top bar of a MUC (beside the subject). It'd be grey when the MUC isn't bookmarked, and yellow if it is. Clicking it will popup a little widget where the user can bookmark/unbookmark/edit bookmark properties.
+
+### Squishing bugs
+If you'd rather fix bugs than write new features, we're happy to find some for you to look at.
