@@ -5,13 +5,13 @@ This page is intended as a quick overview of 'what you need to know' if you want
 ## A brief introduction
 Swift has three parts:
 
-### Swiften
-/Swiften is our XMPP library. All the stream stack belongs in here, along with parsers and serialisers for XMPP elements, and the element classes themselves. There is API documentation at http://swift.im/swiften/
+### /Swiften
+Swiften is our XMPP library. All the stream stack belongs in here, along with parsers and serialisers for XMPP elements, and the element classes themselves. There is API documentation at http://swift.im/swiften/
 
-###/Swift/Controllers
+### /Swift/Controllers
 The controllers contain all the logic in Swift, and tie together Swiften with the UI. The UI is defined as a series of interfaces within the Controllers tree. All manipulation of the UI is done through these, rather than directly (QtUI will ultimately not be the only available interface). Everything starts in the MainController.cpp, so that's the first class to look at here. Events from the UI (e.g. user requests to open a chat) flow through the UIEventStream.
 
-###/Swift/QtUI
+### /Swift/QtUI
 This is an implementation, using Qt, of the UI interfaces defined in the Controllers. Logic doesn't belong in here, just what's necessary to render the Controller requests, and to feed events back. This is the only part of Swift permitted to rely on Qt.
 
 ## Talk to us!
