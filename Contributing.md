@@ -37,7 +37,7 @@ Swift supports a small number of emoticons. This task would see you put an emoti
 ### Star-to-bookmark MUCs
 Swift supports bookmarking MUC rooms, including the option to autojoin them. For this task you'd add a star to the top bar of a MUC (beside the subject). It'd be grey when the MUC isn't bookmarked, and yellow if it is. Clicking it will popup a little widget where the user can bookmark/unbookmark/edit bookmark properties.
 
-### Chat State Indication
+### Client State Indication
 http://xmpp.org/extensions/xep-0352.html defines a method for a client to inform the server that it is inactive (e.g. when a mobile client goes to background) so that the server can take appropriate action (e.g. buffering messages); you could implement this. It'll need the new elements added, parsers and serialisers for them, methods on the CoreClient class to check if the server supports it, and to go inactive and active, and some unit tests.
 
 ### Squishing bugs
