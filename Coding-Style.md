@@ -91,6 +91,17 @@
 - Don't include library headers in public header files (except for boost). If needed, use pimpl to 
   hide the members of a class that depend on a library type. For an example, see 
   `Swiften/Parser/ExpatParser.h`
+- Group includes together. Within a group sort them alphabetically and have a single blank line between groups. The groups should be in the order:
+  - Declaring `.h` file, if you're in a `.cpp`
+  - C Standard Library
+  - C++ Standard library
+  - Boost
+  - Qt
+  - Other third-party libraries (e.g. XML)
+  - Swiften
+  - Swift/Controllers
+  - SwifTools
+  - Swift/QtUI
 
 
 ## Misc
@@ -110,4 +121,3 @@
 - Prefer `vector<>` over `list<>`. Even when regularly inserting or removing from random places in a container, `vector` outperforms `list` (for data types that aren't too large)
 - Use `assert` where a failed precondition would be unrecoverable, but never use an assert based on network traffic. Don't forget to include `<cassert>` if you use `assert`.
 - All parameters passed as references should be `const`.  If you want to break this rule, please ask [us](http://swift.im/support/) first before submitting the patch.
-
