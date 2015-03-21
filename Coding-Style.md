@@ -121,3 +121,4 @@
 - Prefer `vector<>` over `list<>`. Even when regularly inserting or removing from random places in a container, `vector` outperforms `list` (for data types that aren't too large)
 - Use `assert` where a failed precondition would be unrecoverable, but never use an assert based on network traffic. Don't forget to include `<cassert>` if you use `assert`.
 - All parameters passed as references should be `const`.  If you want to break this rule, please ask [us](http://swift.im/support/) first before submitting the patch.
+- In general, declare one variable per line (not `int a = 0, b = 1, c = 3...;`).
