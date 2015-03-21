@@ -22,8 +22,8 @@
   E.g. `getValue`, `setValue`. 
   For boolean tests, use `is` as prefix, e.g. `isValid()`
 - Variable names are camel case, and start with a lower case letter. E.g. `myVariable`.
-- Member variables follow the same naming as variable names. Some people like to add an `_` to the
-  end of member variable names, which is ok (but not required). When editing a class, use the same
+- Member variables follow the same naming as variable names. We people like to add an `_` to the
+  end of member variable names, although not all classes follow this. When editing a class, use the same
   convention as the rest of the member variables.
 - Macro names and constants are capitalized, e.g. `MY_MACRO`, `static const int MY_CONSTANT`
 - Source files have the extension `.cpp` (C++), `.m` (Objective-C), `.mm` (Objective-C++); header 
