@@ -26,7 +26,7 @@
   end of member variable names, although not all classes follow this. When editing a class, use the same
   convention as the rest of the member variables.
 - Macro names and constants are capitalized, e.g. `MY_MACRO`, `static const int MY_CONSTANT`
-- Capitalisation of an acronym/initialism is consistent with the first letter. e.g. raidDisk (not rAIDDisk), controllerForRAID (not controllerForRaid), SASLHandler (not SaslHandler), saslHandler (not sASLHandler.
+- Capitalisation of an acronym/initialism is consistent with the first letter. e.g. raidDisk (not rAIDDisk), controllerForRAID (not controllerForRaid), SASLHandler (not SaslHandler), saslHandler (not sASLHandler).
 - Source files have the extension `.cpp` (C++), `.m` (Objective-C), `.mm` (Objective-C++); header 
   files have the extension `.h`.
 
