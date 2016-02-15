@@ -31,14 +31,8 @@ This requires a quick touch of the Controllers, and is then mostly UI work. When
 ### Connection debug dialog
 This would be a simple view providing a quick diagnostic of the connection/server. It would include server version and uptime, whether the connection is encrypted and if so the server certificate (the certificate information is already available at the top of the roster). This means creating a new Controller and a new dialog in QtUI.
 
-### Emoticon input
-Swift supports a small number of emoticons. This task would see you put an emoticon button in the chat window that the user can press to bring up a dynamic view of the available emoticons, and insert one when it's selected. It might also use the now commonly used unicode emoticons.
-
-### Star-to-bookmark MUCs
-Swift supports bookmarking MUC rooms, including the option to autojoin them. For this task you'd add a star to the top bar of a MUC (beside the subject). It'd be grey when the MUC isn't bookmarked, and yellow if it is. Clicking it will popup a little widget where the user can bookmark/unbookmark/edit bookmark properties.
-
 ### Client State Indication
 http://xmpp.org/extensions/xep-0352.html defines a method for a client to inform the server that it is inactive (e.g. when a mobile client goes to background) so that the server can take appropriate action (e.g. buffering messages); you could implement this. It'll need the new elements added, parsers and serialisers for them, methods on the CoreClient class to check if the server supports it, and to go inactive and active, and some unit tests.
 
 ### Squishing bugs
-If you'd rather fix bugs than write new features, we're happy to find some for you to look at.
+If you'd rather fix bugs than write new features, we're happy to try to find some for you to look at (although we try to run with 0 known bugs, so we might not have any!).
