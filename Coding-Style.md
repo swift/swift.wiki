@@ -33,8 +33,7 @@
 
 ## Formatting
 
-- Use tabs instead of spaces. Everybody has their own preference of tab width, and
-  tabs allow this. Don't format code that is dependent on tab spaces.
+- Use four spaces for indentation, never tabs. (Yes, tabs are the superior option, but the world has spoken)
 - Look throughout the source code to see which indentation style we use
 - Always use braces for control statements, even if the body only contains one statement. E.g.
 
@@ -81,7 +80,7 @@
 ## Includes
 
 - Always use `#include <...>` (so not `#include "..."`)
-- Include as little as possible. Use forward declarations if you don't need the class definition
+- Include as little as possible. Use forward declarations if you don't need the class definition (but only for classes and structs)
 - Include the header of every class you use
 - Never include the following headers in a header file:
   - `iostream`
@@ -121,5 +120,7 @@
 - Prefer pre-increment (`++i`) over post-increment (`i++`).
 - Prefer `vector<>` over `list<>`. Even when regularly inserting or removing from random places in a container, `vector` outperforms `list` (for data types that aren't too large)
 - Use `assert` where a failed precondition would be unrecoverable, but never use an assert based on network traffic. Don't forget to include `<cassert>` if you use `assert`.
+- If a failed precondition isn't unrecoverable, where a crash is worse than the failure, or on network data, never `assert`. Use `SWIFT_LOG_ASSERT` (Swiften/Base/Log.h) in this case.
 - All parameters passed as references should be `const`.  If you want to break this rule, please ask [us](http://swift.im/support/) first before submitting the patch.
 - In general, declare one variable per line (not `int a = 0, b = 1, c = 3...;`).
+- Use C++11 features in preference to their Boost (or other) equivalents, e.g. `for`/`foreach`, `std::shared_ptr`, ...
