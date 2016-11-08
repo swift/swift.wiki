@@ -123,4 +123,6 @@
 - If a failed precondition isn't unrecoverable, where a crash is worse than the failure, or on network data, never `assert`. Use `SWIFT_LOG_ASSERT` (Swiften/Base/Log.h) in this case.
 - All parameters passed as references should be `const`.  If you want to break this rule, please ask [us](http://swift.im/support/) first before submitting the patch.
 - In general, declare one variable per line (not `int a = 0, b = 1, c = 3...;`).
-- Use C++11 features in preference to their Boost (or other) equivalents, e.g. `for`/`foreach`, `std::shared_ptr`, ...
+- Use C++11 features in preference to their Boost (or other) equivalents, e.g. `for`/`foreach`, `std::shared_ptr`, 
+...
+- Never (C-Style-Cast)Something, always explicitly pick a *_cast<> instead, to avoid mistakes accidentally resulting in a reinterpret_cast. Avoid reinterpret_casts, even explicitly.
