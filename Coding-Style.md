@@ -105,6 +105,9 @@
 
 
 ## Misc
+- Use range-based for loops (rather than for(;;) with explicit iterators) where possible. Combine this with `auto` or `const auto` for pointer loop variables, and `auto&` or `const auto&` for object loop variables. Always prefer the `const` variant where possible, e.g.
+
+        for (const auto&, someVector) {...
 
 - Always use `SWIFTEN_OVERRIDE` (`Swiften/Base/Override.h`) when overriding virtual methods, e.g.
 
