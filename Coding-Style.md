@@ -30,6 +30,14 @@
 - Source files have the extension `.cpp` (C++), `.m` (Objective-C), `.mm` (Objective-C++); header 
   files have the extension `.h`.
 
+## Pointers
+- Never use raw pointers for ownership (which implies 'never delete a pointer')
+- If you own an object, use a unique_ptr
+- If ownership is shared (e.g. you create it, and pass it somewhere else that it might outlive you), use a shared_ptr.
+- If using references 'backwards', use a weak_ptr to avoid circular references
+- If a raw pointer is passed in to a constructor, it is same to store it because its lifetime is longer than yours
+- If you own a pointer (or have a raw pointer stored from your constructor), you can pass it into the constructor of any object that you own. The object's life is shorter than yours, and the pointer's life must be longer than yours.
+- Some old code may use raw pointers for ownership; until this is modernised, take care.
 
 ## Formatting
 
