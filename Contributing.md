@@ -22,6 +22,9 @@ We recommend that prospective students get stuck in with some simple tasks befor
 
 If you want to get your hands dirty with some simple(ish) tasks, here are a selection of suggestions. Please do stop by the MUC room to discuss them further (don't feel you have to struggle alone if the new codebase is daunting), we'd like to know what you're working on and we're here to help (support you, not write code for you!). These explanations may not be terribly clear, if not please ask Kev to explain what he meant when he wrote them. The aim here is not for prospective GSoCcers to play "Guess the task". We'll be happy to point you at the appropriate bit of code to start looking.
 
+### Make BOSH cookie-aware
+BOSH is a mechanism where XMPP can be sent over HTTP requests. Swift's simple HTTP functions will discard cookie-setting headers sent by the server, which causes issues for load balancers that use such cookies for routing. You would add support for inspecting cookie headers, and maintain the cookies for the lifetime of a connection. This work would be entirely within the network layer of Swiften.
+
 ### 'Send XML' from Debug window
 Requiring a little code in the Controllers and QtUI, this would add a button to the Debug Console that, when pressed, brings up a window allowing a user to enter XML to send directly. You would select whether to send iq/message/presence stanzas, select appropriate attributes for the stanza type and it would then construct a stanza using a RawXMLPayload, of a type and with attributes dependent upon the user's selection.
 
