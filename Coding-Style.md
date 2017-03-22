@@ -2,7 +2,7 @@
 
 - When editing a file, use the same style as the rest of the file.
 - Treat compiler warnings as errors, except on Windows. Our build will reject code that has compiler warnings in it. You can ensure you don't have warnings by setting `allow_warnings = 0` in the SCons build configuration.
-- Include unittests
+- Include unit tests. Historically the project used CppUnit as testing framework, so most existing tests are written using that framework. However, **new tests should be written using [Google Test](https://github.com/google/googletest)**. For examples, see [here](https://github.com/swift/swift/blob/master/Swift/Controllers/Chat/UnitTest/ChatMessageParserTest.cpp) or [here](https://github.com/swift/swift/blob/master/Swiften/Base/UnitTest/ByteArrayTest.cpp).
 - Add a comment with copyright information to every file you add to the project. The copyright should
   be of the following form:
 
