@@ -2,6 +2,9 @@
 
 This page is intended as a quick overview of 'what you need to know' if you want to start contributing to Swift/Swiften. It's largely written for students hoping to participate in the Google Summer of Code for Swift, although it's generally applicable to anyone wanting to write some code with us, apart from a couple of GSoC-specific bits.
 
+## Use of GitHub for Contributions
+When working on pull requests (PRs) on GitHub, you will receive feedback from other Swift project members. When you adjust your PR based on the feedback, you should submit your new changes as a dedicated commit in your PR branch. This makes it easier for all to see what changes are new and review only the new changes. After the review is complete and all issues have been resolved, the all the commits in a PR can be squashed into one.
+
 ## A brief introduction
 Swift has three parts:
 
