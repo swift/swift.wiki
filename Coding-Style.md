@@ -38,6 +38,7 @@
 - If a raw pointer is passed in to a constructor, it is same to store it because its lifetime is longer than yours
 - If you own a pointer (or have a raw pointer stored from your constructor), you can pass it into the constructor of any object that you own. The object's life is shorter than yours, and the pointer's life must be longer than yours.
 - Some old code may use raw pointers for ownership; until this is modernised, take care.
+- For shared_ptr shortcuts in classes use `using ref = std::shared_ptr<Foo>` instead of `typedef std::shared_ptr<Foo> ref`
 
 ## Formatting
 
