@@ -6,11 +6,15 @@ This page is intended as a quick overview of 'what you need to know' if you want
 When working on pull requests (PRs) on GitHub, you will receive feedback from other Swift project members. When you adjust your PR based on the feedback, you should submit your new changes as a dedicated commit in your PR branch. This makes it easier for all to see what changes are new and review only the new changes. After the review is complete and all issues have been resolved, the all the commits in a PR can be squashed into one.
 
 ## Commit messages
-Your PR should have a [good commit message](https://chris.beams.io/posts/git-commit/) providing a short summary as the first line followed by a detailed description of your change. Furthermore we require a `Test-Information:` section, which describes how and what you tested to ensure your change works as described. Finally, a `License:` section is required for GitHub PRs, for example like:
+Your PR should have a [good commit message](https://chris.beams.io/posts/git-commit/) providing a short summary as the first line followed by a detailed description of your change. Furthermore we require a `Test-Information:` section, which describes how and what you tested to ensure your change works as described. 
+
+Finally, a `License:` section is required for GitHub PRs, for example like:
 
     License:
     
     This patch is BSD-licensed, see Documentation/Licenses/BSD-simplified.txt for details.
+
+This license section is required so that we are able to release the source code as a whole under both GPL and other licenses.
 
 ## A brief introduction
 Swift has three parts:
