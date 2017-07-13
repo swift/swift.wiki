@@ -111,6 +111,7 @@
   - Swift/Controllers
   - SwifTools
   - Swift/QtUI
+- **There is also a script that will help with sorting and grouping the includes accordingly, see [BuildTools/FixIncludes.py](https://github.com/swift/swift/blob/master/BuildTools/FixIncludes.py). Call it with -i to fix the include in place.** If you find any issue with this script, please report it.
 
 
 ## Misc
