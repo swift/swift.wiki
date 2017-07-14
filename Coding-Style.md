@@ -119,9 +119,9 @@
 
         for (const auto&, someVector) {...
 
-- Always use `SWIFTEN_OVERRIDE` (`Swiften/Base/Override.h`) when overriding virtual methods, e.g.
+- Always use C++11 `override` keyword when overriding virtual methods, e.g.
 
-        virtual bool myOverriddenMethod() const SWIFTEN_OVERRIDE
+        virtual bool myOverriddenMethod() const override
 
 - Always use `SWIFTEN_API` (`Swiften/Base/API.h`) on Swiften classes, except for classes that need to
   remain private
